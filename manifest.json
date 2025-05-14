@@ -1,0 +1,12 @@
+
+{
+    "manifest_version": 3,
+    "name": "Lombatech_Extracteur HTML/CSS IA",
+    "version": "1.0",
+    "description": "Extension IA hors ligne pour extraire le HTML et le CSS d'une page web.",
+    "permissions": ["activeTab", "scripting"],
+    "action": {
+    "default_popup": "popup.html",
+    "default_title": "Extracteur HTML/CSS IA"
+    }
+}
